@@ -1,3 +1,3 @@
 Welcome to the Physmotron wiki!
 
-Instructions
+[Instructions](https://github.com/nickd3000/Physmotron/wiki/Home)
