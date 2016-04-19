@@ -1,4 +1,4 @@
-## Special Memory Locations
+## Hardware and Special Memory Locations
 
 Certain memory locations are used to control the virtual hardware of the machine
 
