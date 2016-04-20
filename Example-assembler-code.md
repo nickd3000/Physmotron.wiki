@@ -25,7 +25,7 @@
     hello: db "Hello, world!",0  // Allocate space for message.
 
 
-// Comments can start with // or ;
+        // Comments can start with // or ;
 	//
 	mov r1,5      // Move number 5 into register 1
 	mov r2,var1   // Move address of var1 into r2
