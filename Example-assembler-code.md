@@ -24,6 +24,7 @@
 
     hello: db "Hello, world!",0  // Allocate space for message.
 
+.
 
 	// Comments can start with // or ;
 	//
