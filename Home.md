@@ -1,6 +1,6 @@
 ##Welcome to the Physmotron wiki!
 
-####Physmotron is a Tiny Virtual Machine written in Javascript that includes an assembler and a virtual display.
+Physmotron is a Tiny Virtual Machine written in Javascript that includes an assembler and a virtual display.
 
 [Instructions](https://github.com/nickd3000/Physmotron/wiki/Instructions)
 
